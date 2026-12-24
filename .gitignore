@@ -1,0 +1,8 @@
+# Itemzflow files are not part of this repo
+*.self
+*.pkg
+*.elf
+*.prx
+/item/
+/ITEM00001/
+__pycache__/
